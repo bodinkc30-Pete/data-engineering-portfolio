@@ -36,3 +36,9 @@ Metrics in the live site are dated evidence checkpoints, not a statement that ev
 | 08 | [airflow-dbt-ecommerce-data-platform](https://github.com/bodinkc30-Pete/airflow-dbt-ecommerce-data-platform) | 370 + 37 tests and 257 dbt build results at hosted checkpoint |
 
 Small projects remain deliberately local, source-backed ETL projects. Do not label a recorded DQ output as hosted CI. Public cloud claims are limited to the evidence and workflows actually documented in each repository.
+
+## Evidence audit and verification standard
+
+[All eight project evidence registers](docs/EVIDENCE_INDEX_20261204.md) | [Evidence standard](docs/EVIDENCE_STANDARD.md)
+
+The evidence distinguishes actual UI screenshots, actual log-view captures, diagrams and simulations. All execution claims link to their original source runs. Private source data is excluded.
