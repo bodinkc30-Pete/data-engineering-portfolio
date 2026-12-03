@@ -42,3 +42,7 @@ Small projects remain deliberately local, source-backed ETL projects. Do not lab
 [All eight project evidence registers](docs/EVIDENCE_INDEX_20261204.md) | [Evidence standard](docs/EVIDENCE_STANDARD.md)
 
 The evidence distinguishes actual UI screenshots, actual log-view captures, diagrams and simulations. All execution claims link to their original source runs. Private source data is excluded.
+
+## Fresh native execution follow-up
+
+[Direct native UI and SQL-client evidence for five projects](docs/NATIVE_EVIDENCE_20261204.md). Eleven additional captures from fresh isolated synthetic runs; remaining gaps are disclosed.
