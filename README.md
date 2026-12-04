@@ -50,3 +50,7 @@ The evidence distinguishes actual UI screenshots, actual log-view captures, diag
 ## Runtime follow-up
 
 [Kafka, BigQuery and Airflow evidence and limits](docs/RUNTIME_EVIDENCE_20261204.md).
+
+## Data engineering upgrade audit (2026-12-05)
+
+[Audit across all eight projects and validated P05 pilot](docs/DE_UPGRADE_AUDIT_20261205.md). Five new evidence captures; no additional project or paid cloud resource.
