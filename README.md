@@ -46,3 +46,7 @@ The evidence distinguishes actual UI screenshots, actual log-view captures, diag
 ## Fresh native execution follow-up
 
 [Direct native UI and SQL-client evidence for five projects](docs/NATIVE_EVIDENCE_20261204.md). Eleven additional captures from fresh isolated synthetic runs; remaining gaps are disclosed.
+
+## Runtime follow-up
+
+[Kafka, BigQuery and Airflow evidence and limits](docs/RUNTIME_EVIDENCE_20261204.md).
