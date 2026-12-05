@@ -58,3 +58,7 @@ The evidence distinguishes actual UI screenshots, actual log-view captures, diag
 ## P04 financial engineering rollout (2026-12-05)
 
 [Financial contract and before/after evidence](https://github.com/bodinkc30-Pete/marketing-campaign-data-platform/blob/f1fc1d903b9eb85185458a11496035ea3fa74a91/docs/evidence/engineering-upgrade-20261205/EVIDENCE.md). P04 and P05 upgraded; 114 gallery images.
+
+## P01 SQL engineering rollout (2026-12-05)
+
+[Source contracts, locked environment and index benchmark evidence](https://github.com/bodinkc30-Pete/sql-ecommerce-data-engineering/blob/0f670d2fae4ef690244f822763b88ec751d9fc53/docs/evidence/engineering-upgrade-20261205/EVIDENCE.md). P01, P04 and P05 upgraded; 117 gallery images.
