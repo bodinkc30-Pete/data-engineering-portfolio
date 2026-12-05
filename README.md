@@ -62,3 +62,7 @@ The evidence distinguishes actual UI screenshots, actual log-view captures, diag
 ## P01 SQL engineering rollout (2026-12-05)
 
 [Source contracts, locked environment and index benchmark evidence](https://github.com/bodinkc30-Pete/sql-ecommerce-data-engineering/blob/0f670d2fae4ef690244f822763b88ec751d9fc53/docs/evidence/engineering-upgrade-20261205/EVIDENCE.md). P01, P04 and P05 upgraded; 117 gallery images.
+
+## P03 identity engineering rollout (2026-12-05)
+
+[Identity contracts and PostgreSQL replay evidence](https://github.com/bodinkc30-Pete/influencer-campaign-intelligence-pipeline/blob/ca86c2815953f8e44007ef53b5abf96a9c868127/evidence/engineering-upgrade-20261205/EVIDENCE.md). P01, P03, P04 and P05 upgraded; 120 gallery images.
