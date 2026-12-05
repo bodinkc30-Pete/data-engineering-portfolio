@@ -66,3 +66,7 @@ The evidence distinguishes actual UI screenshots, actual log-view captures, diag
 ## P03 identity engineering rollout (2026-12-05)
 
 [Identity contracts and PostgreSQL replay evidence](https://github.com/bodinkc30-Pete/influencer-campaign-intelligence-pipeline/blob/ca86c2815953f8e44007ef53b5abf96a9c868127/evidence/engineering-upgrade-20261205/EVIDENCE.md). P01, P03, P04 and P05 upgraded; 120 gallery images.
+
+## P02 Lakehouse engineering rollout (2026-12-05)
+
+[Locked runtime and 100,000-event evidence](https://github.com/bodinkc30-Pete/databricks-lakehouse-medallion-pipeline/blob/7af24b9a4fa23c7165c6cb9cd66652070569d555/docs/evidence/engineering-upgrade-20261205/EVIDENCE.md). P01-P05 upgraded; 124 gallery images.
