@@ -22,3 +22,7 @@ Source plan: DATA_ENGINEERING_UPGRADE_PLAN.md. No ninth project, no paid resourc
 
 
 [Engineering before/after](https://github.com/bodinkc30-Pete/ecommerce-data-pipeline/blob/45c81d1781d9a12908654cfb5c6edb8e5ead6c8e/docs/evidence/engineering-pilot-20261205/EVIDENCE.md) | [Benchmark](https://github.com/bodinkc30-Pete/ecommerce-data-pipeline/blob/45c81d1781d9a12908654cfb5c6edb8e5ead6c8e/benchmarks/benchmark_report.md) | [Reliability](https://github.com/bodinkc30-Pete/ecommerce-data-pipeline/blob/45c81d1781d9a12908654cfb5c6edb8e5ead6c8e/docs/evidence/engineering-pilot-20261205/RELIABILITY.md) | [Pilot CI](https://github.com/bodinkc30-Pete/ecommerce-data-pipeline/actions/runs/47402642266)
+
+## P04 rollout — 5 December 2026
+
+P04 completed locked Python 3.12 engineering environment, Ruff lint/format, 24 tests (14 original + 10 financial contracts), identical full-refresh metrics and normalized ledger results. Baseline 2120301 -> f1fc1d903b9eb85185458a11496035ea3fa74a91. Pilot CI passed both jobs: https://github.com/bodinkc30-Pete/marketing-campaign-data-platform/actions/runs/47473352065. Two actual log-view captures. No engine migration; no controlled CPU/RAM benchmark. Exact money guarantees apply to separate ledger only; two F401 exceptions retained. P04 and P05 now upgraded; earlier audit remains historical. [P04 evidence](https://github.com/bodinkc30-Pete/marketing-campaign-data-platform/blob/f1fc1d903b9eb85185458a11496035ea3fa74a91/docs/evidence/engineering-upgrade-20261205/EVIDENCE.md).

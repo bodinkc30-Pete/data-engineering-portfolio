@@ -54,3 +54,7 @@ The evidence distinguishes actual UI screenshots, actual log-view captures, diag
 ## Data engineering upgrade audit (2026-12-05)
 
 [Audit across all eight projects and validated P05 pilot](docs/DE_UPGRADE_AUDIT_20261205.md). Five new evidence captures; no additional project or paid cloud resource.
+
+## P04 financial engineering rollout (2026-12-05)
+
+[Financial contract and before/after evidence](https://github.com/bodinkc30-Pete/marketing-campaign-data-platform/blob/f1fc1d903b9eb85185458a11496035ea3fa74a91/docs/evidence/engineering-upgrade-20261205/EVIDENCE.md). P04 and P05 upgraded; 114 gallery images.
