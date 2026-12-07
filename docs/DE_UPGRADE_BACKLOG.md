@@ -27,3 +27,7 @@ Prioritize P06 offline replay, P07 offline validation and P08 available runtime.
 | Entronica / Amaris / Dexian | All | Practice 90-second English project explanation; assess actual candidate performance |
 
 Mappings supplied by user, not independently verified against current vacancies. Record real screenshots and distinguish local simulations from cloud executions.
+
+## P06 follow-up - 7 December 2026
+
+Offline upgrade passed and published to source main. Historical Pub/Sub/Dataflow 18/18 and IAM 16/16 accepted as existing evidence; no duplicate deployment. Defer Secret Manager/WIF verification, narrower streaming subscriber permissions, billing export, organization-level enforcement, fresh native console capture, and Node.js 20 action-version maintenance (two nonblocking CI warnings).

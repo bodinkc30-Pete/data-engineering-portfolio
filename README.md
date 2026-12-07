@@ -70,3 +70,7 @@ The evidence distinguishes actual UI screenshots, actual log-view captures, diag
 ## P02 Lakehouse engineering rollout (2026-12-05)
 
 [Locked runtime and 100,000-event evidence](https://github.com/bodinkc30-Pete/databricks-lakehouse-medallion-pipeline/blob/7af24b9a4fa23c7165c6cb9cd66652070569d555/docs/evidence/engineering-upgrade-20261205/EVIDENCE.md). P01-P05 upgraded; 124 gallery images.
+
+## P06 offline engineering rollout (2026-12-07)
+
+[Financial and privacy regression evidence](https://github.com/bodinkc30-Pete/bigquery-enterprise-data-platform/blob/b5546887f7817c524a369f0786ab3484d4e48d26/evidence/engineering-upgrade-20261206/EVIDENCE.md). P01-P06 upgraded; 127 gallery images.
