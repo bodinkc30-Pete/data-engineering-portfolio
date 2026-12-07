@@ -27,11 +27,11 @@ Metrics in the live site are dated evidence checkpoints, not a statement that ev
 | Display | Repository | Scope verified |
 |---|---|---|
 | 01 | [sql-ecommerce-data-engineering](https://github.com/bodinkc30-Pete/sql-ecommerce-data-engineering) | 193 tests, 4 expected private-data skips |
-| 02 | [databricks-lakehouse-medallion-pipeline](https://github.com/bodinkc30-Pete/databricks-lakehouse-medallion-pipeline) | repository CI; Databricks runtime evidence is recorded separately |
+| 02 | [databricks-lakehouse-medallion-pipeline](https://github.com/bodinkc30-Pete/databricks-lakehouse-medallion-pipeline) | 114/114 root and Telecom tests; hosted 100,000-event synthetic lab; Databricks runtime evidence is recorded separately |
 | 03 | [influencer-campaign-intelligence-pipeline](https://github.com/bodinkc30-Pete/influencer-campaign-intelligence-pipeline) | 161 regression tests plus synthetic PostgreSQL integration |
 | 04 | [marketing-campaign-data-platform](https://github.com/bodinkc30-Pete/marketing-campaign-data-platform) | recorded DQ includes 97 missing dates and 35 missing statuses; no hosted CI |
 | 05 | [ecommerce-data-pipeline](https://github.com/bodinkc30-Pete/ecommerce-data-pipeline) | 105-row DQ snapshot; no Docker or hosted CI |
-| 06 | [bigquery-enterprise-data-platform](https://github.com/bodinkc30-Pete/bigquery-enterprise-data-platform) | 12/12 recorded runtime checks; public CI is static/publication scope |
+| 06 | [bigquery-enterprise-data-platform](https://github.com/bodinkc30-Pete/bigquery-enterprise-data-platform) | 12/12 recorded read-only runtime checks (Dec 2); 17/17 offline tests and 24/24 replay checks; no fresh cloud deployment |
 | 07 | [aws-production-data-engineering-reliability-platform](https://github.com/bodinkc30-Pete/aws-production-data-engineering-reliability-platform) | 659 passed at public CI checkpoint; AWS evidence is historical |
 | 08 | [airflow-dbt-ecommerce-data-platform](https://github.com/bodinkc30-Pete/airflow-dbt-ecommerce-data-platform) | 371 + 37 tests and 257 dbt build results at hosted checkpoint |
 
