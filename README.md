@@ -74,3 +74,7 @@ The evidence distinguishes actual UI screenshots, actual log-view captures, diag
 ## P06 offline engineering rollout (2026-12-07)
 
 [Financial and privacy regression evidence](https://github.com/bodinkc30-Pete/bigquery-enterprise-data-platform/blob/b5546887f7817c524a369f0786ab3484d4e48d26/evidence/engineering-upgrade-20261206/EVIDENCE.md). P01-P06 upgraded; 127 gallery images.
+
+## P08 orchestration engineering rollout (2026-12-07)
+
+[PostgreSQL recovery and Airflow runtime evidence](https://github.com/bodinkc30-Pete/airflow-dbt-ecommerce-data-platform/blob/fe8db3d9fc26f1d1b5373f6a345e00da875ece13/docs/evidence/engineering-upgrade-20261207/EVIDENCE.md). Four additional captures; 131 gallery references. Pilot CI passed all three jobs.

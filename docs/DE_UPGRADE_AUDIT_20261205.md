@@ -42,3 +42,7 @@ P02: 106 baseline and 114 final local tests, eight new Telecom contracts, lag th
 ## P06 rollout - 7 December 2026
 
 P06: 8 to 17 offline tests, five validator defects fixed; replay 24/24, 24,890 synthetic rows, 10 unchanged CSV hashes. Locked Python 3.12; Ruff E7/E9/F zero findings. Pilot and main CI passed (47781486850, 47783072077). Two actual browser log captures and one native GitHub Actions capture. Historical Phase 24 Pub/Sub/Dataflow runtime (18 checks) and Phase 21 IAM (16 checks) reviewed; not fresh cloud runs. No new cloud resources. [Evidence](https://github.com/bodinkc30-Pete/bigquery-enterprise-data-platform/blob/b5546887f7817c524a369f0786ab3484d4e48d26/evidence/engineering-upgrade-20261206/EVIDENCE.md). Six of eight upgraded.
+
+## P08 rollout - 7 December 2026
+
+371 unit/static and 37 integration/failure tests; dbt 224 tests, 33 executions and eight freshness checks passed. Isolated PostgreSQL recovery on Windows and Linux with role-denial tests. Pilot CI 47827066541 passed all three jobs and 13 Airflow tasks. Four actual screenshots (three log viewers and one native GitHub Actions capture). No fresh local Airflow UI or full-cluster disaster recovery claim. [Evidence](https://github.com/bodinkc30-Pete/airflow-dbt-ecommerce-data-platform/blob/fe8db3d9fc26f1d1b5373f6a345e00da875ece13/docs/evidence/engineering-upgrade-20261207/EVIDENCE.md).

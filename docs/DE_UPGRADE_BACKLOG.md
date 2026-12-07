@@ -31,3 +31,7 @@ Mappings supplied by user, not independently verified against current vacancies.
 ## P06 follow-up - 7 December 2026
 
 Offline upgrade passed and published to source main. Historical Pub/Sub/Dataflow 18/18 and IAM 16/16 accepted as existing evidence; no duplicate deployment. Defer Secret Manager/WIF verification, narrower streaming subscriber permissions, billing export, organization-level enforcement, fresh native console capture, and Node.js 20 action-version maintenance (two nonblocking CI warnings).
+
+## P08 follow-up - 7 December 2026
+
+Hosted pilot Docker/Airflow, dbt freshness and integration, and isolated PostgreSQL backup/restore passed. Defer fresh native local DAG Graph/task log UI capture, full-cluster recovery and production recovery SLA validation. Existing Docker image dependency configuration retained.
