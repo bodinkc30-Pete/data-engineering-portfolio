@@ -32,7 +32,7 @@ Metrics in the live site are dated evidence checkpoints, not a statement that ev
 | 04 | [marketing-campaign-data-platform](https://github.com/bodinkc30-Pete/marketing-campaign-data-platform) | recorded DQ includes 97 missing dates and 35 missing statuses; no hosted CI |
 | 05 | [ecommerce-data-pipeline](https://github.com/bodinkc30-Pete/ecommerce-data-pipeline) | 105-row DQ snapshot; no Docker or hosted CI |
 | 06 | [bigquery-enterprise-data-platform](https://github.com/bodinkc30-Pete/bigquery-enterprise-data-platform) | 12/12 recorded runtime checks; public CI is static/publication scope |
-| 07 | [aws-production-data-engineering-reliability-platform](https://github.com/bodinkc30-Pete/aws-production-data-engineering-reliability-platform) | 640 passed at public CI checkpoint; AWS evidence is historical |
+| 07 | [aws-production-data-engineering-reliability-platform](https://github.com/bodinkc30-Pete/aws-production-data-engineering-reliability-platform) | 659 passed at public CI checkpoint; AWS evidence is historical |
 | 08 | [airflow-dbt-ecommerce-data-platform](https://github.com/bodinkc30-Pete/airflow-dbt-ecommerce-data-platform) | 371 + 37 tests and 257 dbt build results at hosted checkpoint |
 
 Small projects remain deliberately local, source-backed ETL projects. Do not label a recorded DQ output as hosted CI. Public cloud claims are limited to the evidence and workflows actually documented in each repository.
