@@ -14,3 +14,16 @@ Status: P01-P05 engineering upgrades published; 124 gallery references. P02 main
 | ALL | Final visual/privacy/CI audit, candidate explanation and LinkedIn update | Verify all eight repos; no unsupported experience claims |
 
 Prioritize P06 offline replay, P07 offline validation and P08 available runtime. Return to deferred work after these. Record actual evidence before closing each item.
+
+## Interview readiness gaps (2026-12-07, user-provided JD mapping)
+
+| Target | Project | Acceptance |
+|---|---|---|
+| Pipeline operations | P07/P08 | Demonstrate structured logs, retry, rerun, backfill, alert and incident runbook with injected failure and recovery |
+| Sun Vending | P07 | Inspect existing Glue-S3-Redshift chain; offline integration tests first; real AWS execution only with authorization |
+| AIS / Entronica / KTC | P02/P06 | Reuse verified Kafka 100k replay; inspect Pub/Sub only if needed; no duplicate work |
+| Dplus | P01/P08 | Backup and restore isolated database, compare counts and hashes, test allowed and denied roles |
+| GoPomelo / Dexian | P06/P07 | Terraform validation, CI gates, least privilege IAM and secret handling; no credentials published |
+| Entronica / Amaris / Dexian | All | Practice 90-second English project explanation; assess actual candidate performance |
+
+Mappings supplied by user, not independently verified against current vacancies. Record real screenshots and distinguish local simulations from cloud executions.
