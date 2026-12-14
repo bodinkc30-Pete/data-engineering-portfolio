@@ -28,3 +28,13 @@ Status: adopted as a local engineering candidate, not deployed. Based on the sup
 Use existing tooling on ROG; no SonarQube server, local Kubernetes, additional Docker daemon, new startup task, large models or paid EKS. Heavy builds/scans use GitHub-hosted runners only after scope and applicable quota review. Keep public reports synthetic and sanitized. Do not label an unexecuted workflow as passed. Manual pilots do not yet enforce release blocking. Production and external deployment are separate approval boundaries.
 
 Sources: user-supplied CI/CD reference; inspected existing repository workflows; GitHub secure use reference https://docs.github.com/en/actions/reference/security/secure-use ; Trivy action v0.36.0 https://github.com/aquasecurity/trivy-action/releases/tag/v0.36.0 .
+
+## Hosted validation ? 14 December 2026
+
+| Project | Actual hosted outcome | Next acceptance |
+|---|---|---|
+| P02 | [CI passed, run 49291287682](https://github.com/bodinkc30-Pete/databricks-lakehouse-medallion-pipeline/actions/runs/49291287682): 97 Lakehouse and 24 Telecom tests; lint, formatting and notebook compilation passed | [PR #7](https://github.com/bodinkc30-Pete/databricks-lakehouse-medallion-pipeline/pull/7) open; verify PR checks before merging |
+| P07 | [Initial Terraform scan](https://github.com/bodinkc30-Pete/aws-production-data-engineering-reliability-platform/actions/runs/49291309633): six HIGH findings; [re-scan](https://github.com/bodinkc30-Pete/aws-production-data-engineering-reliability-platform/actions/runs/49291764569): two HIGH findings, both AWS-0132 | Four recovery-bucket public-access checks resolved in candidate b432077; 35 local selected tests passed. Review KMS key ownership, IAM, restore, migration and cost; no apply |
+| P08 | [Image build succeeded; scan failed](https://github.com/bodinkc30-Pete/airflow-dbt-ecommerce-data-platform/actions/runs/49291329992): 397 HIGH and 30 CRITICAL findings summed across report targets (not distinct CVEs) | Triage by package, fixed version and runtime compatibility; rebuild and scan exact release digest before promotion |
+
+Security findings are static IaC/image findings, not proof of exploitation or live cloud exposure. P07 and P08 security pilots remain blocking; no suppressions or lowered thresholds. No Docker image was pushed by the security pilots, no AWS resources were created or modified, no new local software was installed, and no paid deployment was executed. The public main branches are not modified by this candidate update. Raw reports retained locally; published links refer to actual hosted runs. Do not advertise full security compliance or production deployment.

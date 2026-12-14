@@ -39,3 +39,7 @@ Hosted pilot Docker/Airflow, dbt freshness and integration, and isolated Postgre
 ## NEO CI/CD standard ? 14 December 2026
 
 See [NEO CI/CD Standard](NEO_CICD_STANDARD.md). P02 local 121/121 tests; P07 Terraform and P08 container security candidates. Hosted checks and release integration remain pending until verified. Prior published evidence and deferred items are retained.
+
+## Hosted CI/CD follow-up ? 14 December 2026
+
+See the hosted validation section of [NEO CI/CD Standard](NEO_CICD_STANDARD.md). P02 hosted CI passed; PR #7 open. P07 reduced six HIGH Terraform findings to two (KMS review required); P08 image built but security scan blocked (427 report entries across targets, not unique CVEs). Both security pilots remain unmerged and must not be bypassed. Existing deferred work retained.
