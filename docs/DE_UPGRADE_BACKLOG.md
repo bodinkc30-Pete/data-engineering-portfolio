@@ -47,3 +47,5 @@ See the hosted validation section of [NEO CI/CD Standard](NEO_CICD_STANDARD.md).
 ## Security hardening checkpoint ? 14 December 2026
 
 P02 merged/main CI passed. P07 KMS candidate hosted static scan passed; provider validation and authorized runtime/migration acceptance outstanding. P08 targeted patch candidate pushed; rescan outcome not yet established at this checkpoint. See NEO_CICD_STANDARD.md. Main and production release gates remain unchanged for P07/P08.
+
+P08 final targeted patch result: [hosted run 49293362869](https://github.com/bodinkc30-Pete/airflow-dbt-ecommerce-data-platform/actions/runs/49293362869) completed. Build and runtime imports passed, scan blocked promotion. Report entries decreased from HIGH 397 / CRITICAL 30 to HIGH 381 / CRITICAL 17; Debian entries 281 to 252; Python findings unchanged. No severity suppression, release or deployment. Full runtime integration and remaining package remediation outstanding.
