@@ -43,3 +43,7 @@ See [NEO CI/CD Standard](NEO_CICD_STANDARD.md). P02 local 121/121 tests; P07 Ter
 ## Hosted CI/CD follow-up ? 14 December 2026
 
 See the hosted validation section of [NEO CI/CD Standard](NEO_CICD_STANDARD.md). P02 hosted CI passed; PR #7 open. P07 reduced six HIGH Terraform findings to two (KMS review required); P08 image built but security scan blocked (427 report entries across targets, not unique CVEs). Both security pilots remain unmerged and must not be bypassed. Existing deferred work retained.
+
+## Security hardening checkpoint ? 14 December 2026
+
+P02 merged/main CI passed. P07 KMS candidate hosted static scan passed; provider validation and authorized runtime/migration acceptance outstanding. P08 targeted patch candidate pushed; rescan outcome not yet established at this checkpoint. See NEO_CICD_STANDARD.md. Main and production release gates remain unchanged for P07/P08.
