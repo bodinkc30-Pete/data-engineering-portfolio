@@ -35,3 +35,7 @@ Offline upgrade passed and published to source main. Historical Pub/Sub/Dataflow
 ## P08 follow-up - 7 December 2026
 
 Hosted pilot Docker/Airflow, dbt freshness and integration, and isolated PostgreSQL backup/restore passed. Defer fresh native local DAG Graph/task log UI capture, full-cluster recovery and production recovery SLA validation. Existing Docker image dependency configuration retained.
+
+## NEO CI/CD standard ? 14 December 2026
+
+See [NEO CI/CD Standard](NEO_CICD_STANDARD.md). P02 local 121/121 tests; P07 Terraform and P08 container security candidates. Hosted checks and release integration remain pending until verified. Prior published evidence and deferred items are retained.
