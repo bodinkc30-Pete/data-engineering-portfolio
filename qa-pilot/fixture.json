@@ -1,4 +1,4 @@
 {
-  "ready": false,
-  "case": "negative-control"
+  "ready": true,
+  "case": "positive-after-negative"
 }
