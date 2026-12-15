@@ -1,0 +1,28 @@
+name: NEO merge protection pilot
+
+on:
+  pull_request:
+    branches: [qa-protection-pilot-base]
+
+permissions:
+  contents: read
+
+jobs:
+  fixture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Evaluate synthetic readiness fixture
+        run: python3 -B -c "import json; from pathlib import Path; assert json.loads(Path('qa-pilot/fixture.json').read_text())['ready'] is True, 'Deliberate QA pilot failure'"
+
+  qa:
+    needs: [fixture]
+    if: always()
+    uses: bodinkc30-Pete/data-engineering-portfolio/.github/workflows/neo-qa-reusable.yml@b2e22066be52edfd3610a0cce9703a9dfca82e26
+    with:
+      gate_sha: b2e22066be52edfd3610a0cce9703a9dfca82e26
+      required_jobs: '["fixture"]'
+      observed_jobs: ${{ format('{{"fixture":"{0}"}}', needs.fixture.result) }}
