@@ -1,0 +1,55 @@
+name: NEO reusable CI gate
+
+on:
+  workflow_call:
+    inputs:
+      gate_sha:
+        description: Reviewed immutable commit of the central gate source
+        required: true
+        type: string
+      required_jobs:
+        required: true
+        type: string
+      observed_jobs:
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Validate gate source reference
+        env:
+          GATE_SHA: ${{ inputs.gate_sha }}
+        run: |
+          [[ "$GATE_SHA" =~ ^[0-9a-f]{40}$ ]]
+      - name: Checkout gate source
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: bodinkc30-Pete/data-engineering-portfolio
+          ref: ${{ inputs.gate_sha }}
+          persist-credentials: false
+      - name: Verify gate source and evaluate declared CI results
+        env:
+          GATE_SHA: ${{ inputs.gate_sha }}
+          REQUIRED_JOBS: ${{ inputs.required_jobs }}
+          OBSERVED_JOBS: ${{ inputs.observed_jobs }}
+          CANDIDATE_SHA: ${{ github.sha }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$GATE_SHA"
+          python3 -B tools/neo_qa_gate.py \
+            --required "$REQUIRED_JOBS" --observed "$OBSERVED_JOBS" \
+            --expected-sha "$GITHUB_SHA" --candidate-sha "$CANDIDATE_SHA" \
+            --report "$RUNNER_TEMP/neo-qa-report.json"
+      - name: Preserve verdict
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: neo-ci-gate-report
+          path: ${{ runner.temp }}/neo-qa-report.json
+          if-no-files-found: warn
+          retention-days: 7

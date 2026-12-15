@@ -1,0 +1,28 @@
+name: NEO reusable QA pilot
+
+on:
+  push:
+    branches: [upgrade/neo-reusable-qa]
+
+permissions:
+  contents: read
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Test deterministic gate and CLI
+        run: python3 -B -m unittest discover -s tests -p test_neo_qa_gate.py -v
+
+  qa:
+    needs: [unit]
+    if: always()
+    uses: ./.github/workflows/neo-qa-reusable.yml
+    with:
+      gate_sha: ${{ github.sha }}
+      required_jobs: '["unit"]'
+      observed_jobs: ${{ format('{{"unit":"{0}"}}', needs.unit.result) }}
